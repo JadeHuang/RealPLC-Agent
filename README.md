@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://www.realplc.com">官网</a> ·
-  <a href="https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.4">下载 v1.1.4</a> ·
+  <a href="https://github.com/JadeHuang/RealPLC-Agent/releases/latest">下载最新版</a> ·
   <a href="https://github.com/JadeHuang/RealPLC-Agent/issues">问题反馈</a> ·
   <a href="CHANGELOG.md">更新日志</a>
 </p>
@@ -29,7 +29,7 @@
 
 当前版本：
 
-> **v1.1.4 — 云端地址随 Agent 内置，配对后启动即自动连接，任务结果重发和日志都有了上限**
+> **v1.1.6 — 修复 CODESYS 自动验证启动超时，改善中文注释和任务程序的回读**
 
 ---
 
@@ -75,7 +75,7 @@ AI 分析 / 修复
 
 ---
 
-## ✨ v1.1.4 主要功能
+## ✨ 主要功能
 
 - 🤖 AI 生成 PLC Structured Text 程序
 - 🔗 RealPLC Agent 本地连接
@@ -129,6 +129,7 @@ AI 分析 / 修复
 - 🔑 Agent 不再在本机按配对当天的到期时间拦下凭据（凭据续期在云端上线配套改动后生效）
 - 📮 云端不接收的任务结果不再无限重发
 - 🗂️ AgentHost 写的日志到 20 MB 轮转，不再无限增长
+- 🧪 Windows 繁忙时，CODESYS 验证以正常优先级启动，超时会报告最后到达的阶段
 
 核心流程：
 
@@ -138,23 +139,23 @@ AI 分析 / 修复
 
 ## 📥 下载
 
-**[⬇️ 打开 RealPLC Agent v1.1.4 发布页（Windows x64）](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.4)**
+**[⬇️ 打开 RealPLC Agent v1.1.6 发布页（Windows x64）](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.6)**
 
 | 项目 | 信息 |
 | --- | --- |
-| 版本 | `v1.1.4` |
-| 文件名 | `RealPLC_Agent_V1.1.4_Setup_x64.exe` |
-| SHA-256 | `C7926F9C583F9599D33EE626092114110513D05AE04483A71D156C2DBFE925A3` |
+| 版本 | `v1.1.6` |
+| 文件名 | `RealPLC_Agent_V1.1.6_Setup_x64.exe` |
+| SHA-256 | `4ed19c369cde85f84dc22cebcae296fe4156cecc9627ae516323cf83aeee99b0` |
 | 发布状态 | 正式 Release（公开测试） |
-| 数字签名 | 当前安装包是否签名以 Release 资产说明为准 |
+| 数字签名 | 未签名，Windows 可能显示未知发布者 |
 
 可在 PowerShell 中校验下载文件：
 
 ```powershell
-Get-FileHash .\RealPLC_Agent_V1.1.4_Setup_x64.exe -Algorithm SHA256
+Get-FileHash .\RealPLC_Agent_V1.1.6_Setup_x64.exe -Algorithm SHA256
 ```
 
-请将计算结果与上表中的 SHA-256 值核对。
+请将计算结果与上表的 SHA-256 值核对，也可下载同一版本的 [SHA-256 校验文件](https://github.com/JadeHuang/RealPLC-Agent/releases/download/v1.1.6/RealPLC_Agent_V1.1.6_Setup_x64.exe.sha256)。
 
 安装完成后启动：
 
@@ -180,7 +181,7 @@ RealPLC Agent
 
 ## 🧪 使用建议
 
-v1.1.4 仍属于公开测试版本。
+v1.1.6 仍属于公开测试版本。
 
 建议优先使用：
 
@@ -324,6 +325,7 @@ PLC Engineering Agent
 
 ## 📚 项目文档
 
+- [v1.1.6 发布说明](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.6)
 - [v1.1.4 发布说明](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.4)
 - [v1.1.3 发布说明](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.3)
 - [v1.1.2 发布说明](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.2)
@@ -343,7 +345,7 @@ PLC Engineering Agent
 ---
 
 <p align="center">
-  <strong>RealPLC Agent v1.1.4</strong>
+  <strong>RealPLC Agent v1.1.6</strong>
 </p>
 
 <p align="center">

@@ -2,6 +2,18 @@
 
 本项目遵循 [Semantic Versioning](https://semver.org/) 进行版本管理。预发布版本使用 `-alpha`、`-beta.N` 或 `-rc.N` 后缀；已发布的版本文件和标签不覆盖、不复用。
 
+## [1.1.6] - 2026-11-30
+
+### 修复
+
+- 调整 Windows Agent 登录任务和 CODESYS 验证子进程优先级，减少系统繁忙时后台启动超时。超时回执包含最后到达的阶段。
+- 使用 CODESYS Scripting 4.2 的静默接口，并兼容较早版本。验证准备回执记录实际编译器版本。
+- 使用 UTF-8 写回编译诊断和中文声明，修正任务配置中的程序引用导致的回读误判，并在隐私模式下验证工程身份。
+
+在 CODESYS V3.5 SP21 Patch 5 上验证了环境准备、Rebuild、Generate Code 和对象回读。Windows 安装包未签名，发布页提供 SHA-256 校验文件。
+
+[查看 v1.1.6 发布说明](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.6)
+
 ## [1.1.4] - 2026-10-12
 
 > 正式 Release（公开测试）。云端连接不再需要客户操心：RealPLC 正式云端的地址随 Agent 内置，配对过的 Agent 启动后自动连接，Agent 不再在本机按 30 天截止凭据（续期在云端上线配套改动后生效）；云端不接收的任务结果不再无限重发，AgentHost 的日志有了大小上限。
