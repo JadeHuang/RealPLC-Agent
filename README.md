@@ -29,7 +29,7 @@
 
 当前版本：
 
-> **v1.1.6 — 修复 CODESYS 自动验证启动超时，改善中文注释和任务程序的回读**
+> **v1.1.14 — Agent 一键更新，CODESYS 可直接打开已验证的工程**
 
 ---
 
@@ -139,23 +139,23 @@ AI 分析 / 修复
 
 ## 📥 下载
 
-**[⬇️ 打开 RealPLC Agent v1.1.6 发布页（Windows x64）](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.6)**
+**[⬇️ 打开 RealPLC Agent v1.1.14 发布页（Windows x64）](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.14)**
 
 | 项目 | 信息 |
 | --- | --- |
-| 版本 | `v1.1.6` |
-| 文件名 | `RealPLC_Agent_V1.1.6_Setup_x64.exe` |
-| SHA-256 | `4ed19c369cde85f84dc22cebcae296fe4156cecc9627ae516323cf83aeee99b0` |
+| 版本 | `v1.1.14` |
+| 文件名 | `RealPLC_Agent_V1.1.14_Setup_x64.exe` |
+| SHA-256 | `d702b3556f7ec9dd40330c1466f082ae992eebc687d717dca89065643598a3d6` |
 | 发布状态 | 正式 Release（公开测试） |
 | 数字签名 | 未签名，Windows 可能显示未知发布者 |
 
 可在 PowerShell 中校验下载文件：
 
 ```powershell
-Get-FileHash .\RealPLC_Agent_V1.1.6_Setup_x64.exe -Algorithm SHA256
+Get-FileHash .\RealPLC_Agent_V1.1.14_Setup_x64.exe -Algorithm SHA256
 ```
 
-请将计算结果与上表的 SHA-256 值核对，也可下载同一版本的 [SHA-256 校验文件](https://github.com/JadeHuang/RealPLC-Agent/releases/download/v1.1.6/RealPLC_Agent_V1.1.6_Setup_x64.exe.sha256)。
+请将计算结果与上表的 SHA-256 值核对，也可下载同一版本的 [SHA-256 校验文件](https://github.com/JadeHuang/RealPLC-Agent/releases/download/v1.1.14/RealPLC_Agent_V1.1.14_Setup_x64.exe.sha256)。
 
 安装完成后启动：
 
@@ -181,7 +181,7 @@ RealPLC Agent
 
 ## 🧪 使用建议
 
-v1.1.6 仍属于公开测试版本。
+v1.1.14 仍属于公开测试版本。
 
 建议优先使用：
 
@@ -325,7 +325,7 @@ PLC Engineering Agent
 
 ## 📚 项目文档
 
-- [v1.1.6 发布说明](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.6)
+- [v1.1.14 发布说明](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.14)
 - [v1.1.4 发布说明](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.4)
 - [v1.1.3 发布说明](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.3)
 - [v1.1.2 发布说明](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.2)
@@ -345,7 +345,7 @@ PLC Engineering Agent
 ---
 
 <p align="center">
-  <strong>RealPLC Agent v1.1.6</strong>
+  <strong>RealPLC Agent v1.1.14</strong>
 </p>
 
 <p align="center">
