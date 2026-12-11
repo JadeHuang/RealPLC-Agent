@@ -2,6 +2,10 @@
 
 本项目遵循 [Semantic Versioning](https://semver.org/) 进行版本管理。预发布版本使用 `-alpha`、`-beta.N` 或 `-rc.N` 后缀；已发布的版本文件和标签不覆盖、不复用。
 
+## [1.1.24-rc.1] - 2026-12-11
+
+TIA 验证前的依赖检查会跳过注释和字符串中的示例名称。上一版会将这类名称误报为缺失的 UDT，阻止编译。新版对同一 SCL 工件通过预检，并保留对实际缺失类型的检查。验收包同时更新了 CODESYS 连接器。现场已确认升级后保留配对。若 V18 同时运行搜索子进程，正式验证仍可能在写入前返回 VALIDATION_BASELINE_STATE_UNKNOWN。[安装包和校验文件](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.24-rc.1)
+
 ## [1.1.23-rc.1] - 2026-12-11
 
 Windows 工程台验收版。TIA Worker 递归查找设备组中的 PLC，桌面配置可按完整名称选择编译目标。CODESYS 修复流程在首次绑定前检查工程文件锁，识别已在独立窗口打开的工程。安装包及校验文件见 [GitHub 预发布页](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.23-rc.1)。
