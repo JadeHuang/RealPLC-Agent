@@ -31,6 +31,8 @@
 
 > **v1.1.14 — Agent 一键更新，CODESYS 可直接打开已验证的工程**
 
+Windows 工程台可另行下载 TIA 嵌套设备组和 CODESYS 已开工程保护的验收包。安装包 SHA-256 和现场验收范围见 [v1.1.23-rc.1 预发布页](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.23-rc.1)。
+
 ---
 
 ## 🔄 CODESYS 闭环验证

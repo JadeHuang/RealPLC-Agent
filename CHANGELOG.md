@@ -2,6 +2,10 @@
 
 本项目遵循 [Semantic Versioning](https://semver.org/) 进行版本管理。预发布版本使用 `-alpha`、`-beta.N` 或 `-rc.N` 后缀；已发布的版本文件和标签不覆盖、不复用。
 
+## [1.1.23-rc.1] - 2026-12-11
+
+Windows 工程台验收版。TIA Worker 递归查找设备组中的 PLC，桌面配置可按完整名称选择编译目标。CODESYS 修复流程在首次绑定前检查工程文件锁，识别已在独立窗口打开的工程。安装包及校验文件见 [GitHub 预发布页](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.23-rc.1)。
+
 ## [1.1.14] - 2026-12-03
 
 从 RealPLC Agent 或工作台确认更新后，Agent 自动下载并校验安装包，等待执行中的作业结束，完成安装并重新打开 Agent。升级显示进度并保留 Windows 管理员授权。正式覆盖安装先退出旧 Agent 和占用 OPC UA 文件的 HTTP 进程。CODESYS SP21 可直接打开已验证的工程并返回窗口回执；聊天自动复用需要配套工作台。
