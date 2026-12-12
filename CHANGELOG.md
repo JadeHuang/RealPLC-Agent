@@ -6,6 +6,8 @@
 
 TIA V18 的基线检查增加对西门子搜索子进程的识别，保留原有工程窗口保护。CODESYS 连接器核对单 FB 的实际编译覆盖，同一连接器在 SP21 Patch 5 的网页正例通过，负例回读 C32。完整 1.1.26 安装包的 V18 网页编译待现场复验。[安装包、校验值和验收范围](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.26-rc.1)
 
+2026-12-13 更新本预发布安装包。1.1.26 宿主搭载新版 CODESYS 连接器，新增独立 FUNCTION 编译覆盖和工程占用检查。SP21 Patch 5 已用现有 Scripting 跑过配对自动就绪、真实网页编译正例和 C32 反例。干净 Windows 的自动下载安装仍待验收。[更新后安装包和 SHA-256](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.26-rc.1)
+
 ## [1.1.24-rc.1] - 2026-12-11
 
 TIA 验证前的依赖检查会跳过注释和字符串中的示例名称。上一版会将这类名称误报为缺失的 UDT，阻止编译。新版对同一 SCL 工件通过预检，并保留对实际缺失类型的检查。验收包同时更新了 CODESYS 连接器。现场已确认升级后保留配对。若 V18 同时运行搜索子进程，正式验证仍可能在写入前返回 VALIDATION_BASELINE_STATE_UNKNOWN。[安装包和校验文件](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.24-rc.1)
