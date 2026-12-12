@@ -31,7 +31,7 @@
 
 > **v1.1.14 — Agent 一键更新，CODESYS 可直接打开已验证的工程**
 
-Windows 工程台可另行下载 TIA 嵌套设备组、SCL 依赖预检与 CODESYS 已开工程保护的验收包。安装包 SHA-256 和现场验收范围见 [v1.1.24-rc.1 预发布页](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.24-rc.1)。
+Windows 工程台验收版 1.1.26 包含 TIA V18 组内 PLC 和搜索子进程识别修复，以及 CODESYS 单 FB 编译覆盖检查。安装包、SHA-256 和现场复验范围见 [v1.1.26-rc.1 预发布页](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.26-rc.1)。
 
 ---
 
