@@ -2,6 +2,14 @@
 
 本项目遵循 [Semantic Versioning](https://semver.org/) 进行版本管理。预发布版本使用 `-alpha`、`-beta.N` 或 `-rc.N` 后缀；已发布的版本文件和标签不覆盖、不复用。
 
+## [1.1.27-rc.1] - 2026-12-14
+
+CODESYS 读取窗口的身份不再只按 PID 判断。新版同时校验可执行路径和进程启动时间；PID 被 Windows 复用给 `wslhost` 等无关进程时，不再把它当成原来的 CODESYS 窗口，而是自动打开新窗口。无法确认身份、但原进程已经退出且工程没有被其他窗口占用时，也会自动重开；只有进程仍存活或工程被其他窗口锁定时才要求人工处理。读取失败的具体错误码会传到界面，不再统一显示为泛化错误。
+
+验证：staged bundle 自检 PASS；合成工程原生重开 PASS；已占用窗口拒绝 PASS；复用 PID 自动重开 PASS；本机安装后真实工程读取 PASS。
+
+安装包：`RealPLC_Agent_V1.1.27_Setup_x64.exe`，SHA-256 `bc693ee5b7c623f109d4eebbb76a2ca8567aef490713a7f3f1c5af0f5fa33e8c`。[发布页](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.27-rc.1)
+
 ## [1.1.26-rc.1] - 2026-12-12
 
 TIA V18 的基线检查增加对西门子搜索子进程的识别，保留原有工程窗口保护。CODESYS 连接器核对单 FB 的实际编译覆盖，同一连接器在 SP21 Patch 5 的网页正例通过，负例回读 C32。完整 1.1.26 安装包的 V18 网页编译待现场复验。[安装包、校验值和验收范围](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.26-rc.1)
