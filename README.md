@@ -27,6 +27,8 @@
 
 它负责连接 **RealPLC AI** 与本机 PLC 开发环境，让 AI 不仅能够生成 PLC 程序，还可以进一步进入真实工程环境进行验证。
 
+**1.1.28 安装包待上传。** 可先查看 [发布说明](docs/RELEASE_NOTES_v1.1.28.md) 和 [SHA-256](checksums/v1.1.28/RealPLC_Agent_V1.1.28_Setup_x64.exe.sha256)。当前可下载版本不变。
+
 当前工程台验收版
 
 > **v1.1.27-rc.1 — CODESYS 读取窗口身份修复**
