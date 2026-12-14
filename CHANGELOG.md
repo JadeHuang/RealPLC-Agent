@@ -2,7 +2,7 @@
 
 本项目遵循 [Semantic Versioning](https://semver.org/) 进行版本管理。预发布版本使用 `-alpha`、`-beta.N` 或 `-rc.N` 后缀；已发布的版本文件和标签不覆盖、不复用。
 
-## [1.1.28] - 2026-12-14（安装包待上传）
+## [1.1.28-rc.1] - 2026-12-14
 
 修复 CODESYS 在隐私模式下误丢工程树应用路径的问题。关联工程编译会核对对象与应用归属，不再因路径缺失而默认选应用。[发布说明](docs/RELEASE_NOTES_v1.1.28.md) · [SHA-256](checksums/v1.1.28/RealPLC_Agent_V1.1.28_Setup_x64.exe.sha256)
 
