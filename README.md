@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://www.realplc.com">官网</a> ·
-  <a href="https://github.com/JadeHuang/RealPLC-Agent/releases/download/v1.1.28-rc.1/RealPLC_Agent_V1.1.28_Setup_x64.exe">下载 v1.1.28-rc.1（Windows x64）</a> ·
+  <a href="https://www.realplc.com/api/realplc-agent/download">官网下载 v1.1.29（Windows x64）</a> ·
   <a href="https://github.com/JadeHuang/RealPLC-Agent/issues">问题反馈</a> ·
   <a href="CHANGELOG.md">更新日志</a>
 </p>
@@ -27,13 +27,9 @@
 
 它负责连接 **RealPLC AI** 与本机 PLC 开发环境，让 AI 不仅能够生成 PLC 程序，还可以进一步进入真实工程环境进行验证。
 
-**1.1.28 工程台预发布已可下载。** 查看 [发布说明](docs/RELEASE_NOTES_v1.1.28.md) 和 [SHA-256](checksums/v1.1.28/RealPLC_Agent_V1.1.28_Setup_x64.exe.sha256)。
+**官网现提供 RealPLC Agent 1.1.29（Windows x64）。** 查看 [版本说明](docs/RELEASE_NOTES_v1.1.29.md) 和 [SHA-256](checksums/v1.1.29/RealPLC-Agent-Setup-x64.exe.sha256)。
 
-当前工程台验收版
-
-> **v1.1.28-rc.1 — CODESYS 应用路径修复**
-
-新版保留工程树应用逻辑路径、继续脱敏磁盘路径。本机已完成覆盖安装并核对版本、配对重连及 Worker 哈希。[安装包和 SHA-256](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.28-rc.1)
+本包改进覆盖升级、配对保留、静默启动，以及 CODESYS 和 TIA 诊断。安装包未签名；同包在 TIA 主机的覆盖安装、原生编译与回退尚未完成验收。需要回退时请保留 [v1.1.28-rc.1](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.28-rc.1)。
 
 ---
 
@@ -143,23 +139,23 @@ AI 分析 / 修复
 
 ## 📥 下载
 
-**[⬇️ 下载 RealPLC Agent v1.1.28-rc.1（Windows x64）](https://github.com/JadeHuang/RealPLC-Agent/releases/download/v1.1.28-rc.1/RealPLC_Agent_V1.1.28_Setup_x64.exe)** · [预发布说明](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.28-rc.1)
+**[⬇️ 官网下载 RealPLC Agent v1.1.29（Windows x64）](https://www.realplc.com/api/realplc-agent/download)** · [版本说明](docs/RELEASE_NOTES_v1.1.29.md) · [v1.1.28-rc.1 回退包](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.28-rc.1)
 
 | 项目 | 信息 |
 | --- | --- |
-| 版本 | `v1.1.28-rc.1` |
-| 文件名 | `RealPLC_Agent_V1.1.28_Setup_x64.exe` |
-| SHA-256 | `3aa7b05816f0d11ca8dac343a8b5eaf805959854e17be06b825155e929fc7406` |
-| 发布状态 | 工程台预发布验收 |
+| 版本 | `1.1.29` |
+| 官网下载文件名 | `RealPLC-Agent-Setup-x64.exe` |
+| SHA-256 | `390d2a51c97abf5c4bad2e4741098895d750a905727b03ebbcc02ccf2b213c29` |
+| 发布渠道 | RealPLC 官网；GitHub RC2 尚未公开发布 |
 | 数字签名 | 未签名，Windows 可能显示未知发布者 |
 
 可在 PowerShell 中校验下载文件：
 
 ```powershell
-Get-FileHash .\RealPLC_Agent_V1.1.28_Setup_x64.exe -Algorithm SHA256
+Get-FileHash .\RealPLC-Agent-Setup-x64.exe -Algorithm SHA256
 ```
 
-请将计算结果与上表的 SHA-256 值核对，也可下载同一版本的 [SHA-256 校验文件](https://github.com/JadeHuang/RealPLC-Agent/releases/download/v1.1.28-rc.1/RealPLC_Agent_V1.1.28_Setup_x64.exe.sha256)。
+请将结果与上表或 [SHA-256 校验文件](checksums/v1.1.29/RealPLC-Agent-Setup-x64.exe.sha256) 核对。
 
 安装完成后启动：
 
@@ -351,7 +347,7 @@ PLC Engineering Agent
 ---
 
 <p align="center">
-  <strong>RealPLC Agent v1.1.28-rc.1</strong>
+  <strong>RealPLC Agent v1.1.29</strong>
 </p>
 
 <p align="center">
