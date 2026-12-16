@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://www.realplc.com">官网</a> ·
-  <a href="https://www.realplc.com/api/realplc-agent/download">官网下载 v1.1.29（Windows x64）</a> ·
+  <a href="https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.31">下载 v1.1.31（Windows x64）</a> ·
   <a href="https://github.com/JadeHuang/RealPLC-Agent/issues">问题反馈</a> ·
   <a href="CHANGELOG.md">更新日志</a>
 </p>
@@ -27,9 +27,9 @@
 
 它负责连接 **RealPLC AI** 与本机 PLC 开发环境，让 AI 不仅能够生成 PLC 程序，还可以进一步进入真实工程环境进行验证。
 
-**官网现提供 RealPLC Agent 1.1.29（Windows x64）。** 查看 [版本说明](docs/RELEASE_NOTES_v1.1.29.md) 和 [SHA-256](checksums/v1.1.29/RealPLC-Agent-Setup-x64.exe.sha256)。
+**RealPLC Agent 1.1.31（Windows x64）已发布。** 查看 [版本说明](docs/RELEASE_NOTES_v1.1.31.md) 和 [SHA-256](checksums/v1.1.31/RealPLC_Agent_V1.1.31_Setup_x64.exe.sha256)。
 
-本包改进覆盖升级、配对保留、静默启动，以及 CODESYS 和 TIA 诊断。安装包未签名；同包在 TIA 主机的覆盖安装、原生编译与回退尚未完成验收。需要回退时请保留 [v1.1.28-rc.1](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.28-rc.1)。
+本包合入 TIA 工程选择器与目标校验改进（轻量发现、工程用途/生命周期分类、临时验证工程隔离、服务端关联校验与自动读取闭环）、CODESYS Connector 0.1.3 依赖准备与修复闭环，以及 Agent 更新说明的简单 Markdown 渲染。安装包未签名；真实 TIA 主机的覆盖安装、原生编译与回退尚未完成验收。需要回退时请保留 [v1.1.30](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.30)。
 
 ---
 

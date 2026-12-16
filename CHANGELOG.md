@@ -2,6 +2,10 @@
 
 本项目遵循 [Semantic Versioning](https://semver.org/) 进行版本管理。预发布版本使用 `-alpha`、`-beta.N` 或 `-rc.N` 后缀；已发布的版本文件和标签不覆盖、不复用。
 
+## [1.1.31] - 2026-12-16
+
+TIA 工程关联体验优化：打开选择器自动轻量发现明确绑定的工程电脑上已打开的工程（不扫描目录、不读取 PLC/OB 内容），支持多进程/多版本并区分实时与缓存；工程登记新增用途与生命周期元数据，临时验证工程从普通关联入口排除且不能通过普通关联绑定；关联由用户显式确认，服务端校验 Agent、TIA 版本、工程身份与权限后持久化，确认后自动复用现有快照读取链路并分别呈现关联与读取状态；移除无打开工程自动新建回退，原生 TIA 新建入口移至工程面板。同时延续 CODESYS Connector 0.1.3 依赖准备与修复闭环，管理后台安装包与 Markdown 更新说明可一起选择上传，Agent 更新弹窗简单渲染 Markdown。安装包未签名；真实 TIA V18/V21 环境验收尚未执行。[版本说明](docs/RELEASE_NOTES_v1.1.31.md) · [SHA-256](checksums/v1.1.31/RealPLC_Agent_V1.1.31_Setup_x64.exe.sha256)
+
 ## [1.1.29] - 2026-12-15
 
 RealPLC 官网下载入口已提供 Windows x64 安装包。改进覆盖安装后的设备身份及配对保留、登录后静默启动、CODESYS 运行前校验与失败清理，以及 TIA Worker 和 Bridge 的基线读取诊断。本包不包含单独部署的 R5 Gateway/Web 更新。安装包未签名；同包的 TIA 覆盖安装、原生编译和回退仍待验收。[版本说明](docs/RELEASE_NOTES_v1.1.29.md) · [SHA-256](checksums/v1.1.29/RealPLC-Agent-Setup-x64.exe.sha256)
