@@ -2,6 +2,14 @@
 
 本项目遵循 [Semantic Versioning](https://semver.org/) 进行版本管理。预发布版本使用 `-alpha`、`-beta.N` 或 `-rc.N` 后缀；已发布的版本文件和标签不覆盖、不复用。
 
+## [1.1.43] - 2026-12-21
+
+- 继承 1.1.42 的 TIA 逐版本能力上报和精确版本选择；关联工程按所需版本执行，不用默认最高版本替代。
+- TIA Openness 硬件快照分别读取模块地址范围和原生离散通道；缺少位地址、位宽或 I/O 方向时不推测。
+- CODESYS Connector 0.1.4 不变。Windows x64 安装包未签名；完整现场验收仍待完成。
+
+[GitHub Release](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.43) · [版本说明](docs/RELEASE_NOTES_v1.1.43.md) · [SHA-256](checksums/v1.1.43/RealPLC_Agent_V1.1.43_x64.exe.sha256)
+
 ## [1.1.41] - 2026-12-17
 
 基于 1.1.31 之后的本地 QA 迭代（1.1.32–1.1.40，未单独发布）：TIA 工作副本与只信任 Agent 记录的工作副本/验证副本判定、TIA 桌面多窗口工程发现、工作台显式一键升级、持久 Agent 窗口显示状态；本版网页被动更新仅在 Agent 本机已配置的可信 HTTPS 来源提供校验和匹配的更高版本时进入下载、空闲保护和 Windows UAC，未发版、来源不可达或同版本不再弹 Agent 对话框；TIA 窗口缺项发现回执按互斥原因统计数量，不发送路径、工程名、PID 或源码。安装包未签名；TIA 合成回归 24 项与模拟更新路径 32 项通过，构建阶段未执行覆盖安装、Windows UAC、TIA 真机重读或 PLC 操作。[版本说明](docs/RELEASE_NOTES_v1.1.41.md) · [SHA-256](checksums/v1.1.41/RealPLC_Agent_V1.1.41_x64.exe.sha256)
