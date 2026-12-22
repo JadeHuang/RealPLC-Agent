@@ -2,6 +2,15 @@
 
 本项目遵循 [Semantic Versioning](https://semver.org/) 进行版本管理。预发布版本使用 `-alpha`、`-beta.N` 或 `-rc.N` 后缀；已发布的版本文件和标签不覆盖、不复用。
 
+## [1.1.46] - 2026-12-22
+
+- 修复 TIA 工程快照误删逻辑文件夹路径的问题；保留原生工程树层级。
+- TIA Portal V18 真实只读检验：248/248 XML 和 SHA-256 校验通过，无导出失败或截断；94 个文件夹、91 个嵌套，最深 5 层。未保存、编译或连接/下装 PLC。
+- CODESYS Connector 0.1.4 随包 5 个文件与 1.1.45 完全一致。Windows x64 安装包未签名，请核对 SHA-256。
+
+[GitHub Release](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.46) · [版本说明](docs/RELEASE_NOTES_v1.1.46.md) · [SHA-256](checksums/v1.1.46/RealPLC_Agent_V1.1.46_x64.exe.sha256)
+
+
 ## [1.1.43] - 2026-12-21
 
 - 继承 1.1.42 的 TIA 逐版本能力上报和精确版本选择；关联工程按所需版本执行，不用默认最高版本替代。

@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="https://www.realplc.com">官网</a> ·
-  <a href="https://github.com/JadeHuang/RealPLC-Agent/releases/latest">下载 v1.1.43（Windows x64）</a> ·
+  <a href="https://github.com/JadeHuang/RealPLC-Agent/releases/latest">下载 v1.1.46（Windows x64）</a> ·
   <a href="https://github.com/JadeHuang/RealPLC-Agent/issues">问题反馈</a> ·
   <a href="CHANGELOG.md">更新日志</a>
 </p>
@@ -27,9 +27,9 @@
 
 它负责连接 **RealPLC AI** 与本机 PLC 开发环境，让 AI 不仅能够生成 PLC 程序，还可以进一步进入真实工程环境进行验证。
 
-**RealPLC Agent 1.1.43（Windows x64）已发布。** 查看 [版本说明](docs/RELEASE_NOTES_v1.1.43.md) 和 [SHA-256](checksums/v1.1.43/RealPLC_Agent_V1.1.43_x64.exe.sha256)。
+**RealPLC Agent 1.1.46（Windows x64）已发布。** 查看 [版本说明](docs/RELEASE_NOTES_v1.1.46.md) 和 [SHA-256](checksums/v1.1.46/RealPLC_Agent_V1.1.46_x64.exe.sha256)。
 
-1.1.43 继承 1.1.42 的 TIA 逐版本能力上报与精确版本选择，补充 TIA Openness 硬件快照的原生离散通道回读；CODESYS Connector 0.1.4 不变。安装包未签名，建议先用测试工程验证；完整的 V18 通道回读、位绑定和原生编译现场验收仍待完成。
+修复 TIA 工程树的逻辑文件夹路径被误判为 Windows 文件路径的问题，保留原生文件夹层级。CODESYS Connector 0.1.4 随包文件与 1.1.45 完全一致。安装包未作 Authenticode 签名，请从官方渠道下载并核对 SHA-256。
 
 ---
 
@@ -144,25 +144,25 @@ AI 分析 / 修复
 
 ## 📥 下载
 
-**[⬇️ 官网下载 RealPLC Agent v1.1.43（Windows x64）](https://www.realplc.com/api/realplc-agent/download)** · [GitHub Release](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.43) · [版本说明](docs/RELEASE_NOTES_v1.1.43.md) · [v1.1.41 回退包](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.41)
+**[⬇️ 官网下载 RealPLC Agent（官网当前版本）](https://www.realplc.com/api/realplc-agent/download)** · [GitHub Release](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.46) · [版本说明](docs/RELEASE_NOTES_v1.1.46.md) · [v1.1.43 历史版本](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.43)
 
 | 项目 | 信息 |
 | --- | --- |
-| 版本 | `1.1.43` |
-| GitHub 安装包文件名 | `RealPLC_Agent_V1.1.43_x64.exe` |
-| 官网下载文件名 | `RealPLC-Agent-Setup-x64.exe`（与 GitHub 安装包为同一文件） |
-| 大小 | 239,788,432 字节 |
-| SHA-256 | `0f22baf9528c508cd8a6070b9415ed1f55b858516be070d7e169fe5cc2fdac9c` |
+| 版本 | `1.1.46` |
+| GitHub 安装包文件名 | `RealPLC_Agent_V1.1.46_x64.exe` |
+| 官网下载文件名 | `RealPLC-Agent-Setup-x64.exe`（官网同步后与此版 GitHub 安装包一致） |
+| 大小 | 239,796,557 字节 |
+| SHA-256 | `60f9a7f8492ac8f6e1cf41bd52af7b6f6757a96201a808af738d56805e18047a` |
 | 发布渠道 | RealPLC 官网与 GitHub Releases |
 | 数字签名 | 未签名，Windows 可能显示未知发布者 |
 
 可在 PowerShell 中校验下载文件：
 
 ```powershell
-Get-FileHash .\RealPLC_Agent_V1.1.43_x64.exe -Algorithm SHA256
+Get-FileHash .\RealPLC_Agent_V1.1.46_x64.exe -Algorithm SHA256
 ```
 
-请将结果与上表或 [SHA-256 校验文件](checksums/v1.1.43/RealPLC_Agent_V1.1.43_x64.exe.sha256) 核对。官网下载的文件名不同，请以 SHA-256 为准。
+请将结果与上表或 [SHA-256 校验文件](checksums/v1.1.46/RealPLC_Agent_V1.1.46_x64.exe.sha256) 核对。官网文件名可能不同。只在官网版本也是 1.1.46 时使用上表 SHA-256 校验。
 
 安装完成后启动：
 
@@ -188,7 +188,7 @@ RealPLC Agent
 
 ## 🧪 使用建议
 
-安装前可保留 [v1.1.41 回退包](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.41)。
+安装前可保留 [v1.1.43 历史版本](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.43)。
 
 建议优先使用：
 
@@ -332,7 +332,7 @@ PLC Engineering Agent
 
 ## 📚 项目文档
 
-- [v1.1.43 发布说明](docs/RELEASE_NOTES_v1.1.43.md)
+- [v1.1.46 发布说明](docs/RELEASE_NOTES_v1.1.46.md)
 - [v1.1.41 历史发布说明](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.41)
 - [v1.1.28-rc.1 预发布说明](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.28-rc.1)
 - [v1.1.27-rc.1 预发布说明](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.27-rc.1)
@@ -356,7 +356,7 @@ PLC Engineering Agent
 ---
 
 <p align="center">
-  <strong>RealPLC Agent v1.1.43</strong>
+  <strong>RealPLC Agent v1.1.46</strong>
 </p>
 
 <p align="center">
