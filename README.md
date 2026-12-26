@@ -31,6 +31,13 @@
 
 修复 TIA 工程树的逻辑文件夹路径被误判为 Windows 文件路径的问题，保留原生文件夹层级。CODESYS Connector 0.1.4 随包文件与 1.1.45 完全一致。安装包未作 Authenticode 签名，请从官方渠道下载并核对 SHA-256。
 
+### 本地验收候选 · RealPLC Agent 1.1.53
+
+1.1.53 是尚未公开发布的 Windows x64 本地验收候选。新增独立单 POU（FUNCTION / FUNCTION_BLOCK）验证的隔离范围、关闭及清理证据保护；CODESYS Visualization 候选的布局与回执也有更新。相关新增原生能力默认关闭，真实 IDE 编译、工程闭环、安装升级和设备运行仍待验收。
+
+- [1.1.53 候选版本说明](docs/RELEASE_NOTES_v1.1.53.md) · [MT1 构建与验收记录](docs/MT1_v1.1.53.md)
+- 本次仅登记候选版本文档，不提供候选安装包或下载链接；当前公开下载和最新稳定入口仍为 1.1.46。
+
 ---
 
 ## 🔄 CODESYS 闭环验证
