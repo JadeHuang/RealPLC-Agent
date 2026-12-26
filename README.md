@@ -36,7 +36,7 @@
 1.1.53 是 Windows x64 公开预发布候选（v1.1.53-rc.1）。新增独立单 POU（FUNCTION / FUNCTION_BLOCK）验证的隔离范围、关闭及清理证据保护；CODESYS Visualization 候选的布局与回执也有更新。相关新增原生能力默认关闭，真实 IDE 编译、工程闭环、安装升级和设备运行仍待验收。
 
 - [1.1.53 候选版本说明](docs/RELEASE_NOTES_v1.1.53.md) · [MT1 构建与验收记录](docs/MT1_v1.1.53.md)
-- [公开预发布页面](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.53-rc.1)；附件由维护者另行上传。当前稳定下载和官网入口仍为 1.1.46。
+- [公开预发布页面](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.53-rc.1)；安装包与校验文件已上传。当前稳定下载和官网入口仍为 1.1.46。
 
 ---
 

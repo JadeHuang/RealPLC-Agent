@@ -1,6 +1,6 @@
 # RealPLC Agent 1.1.53 · Windows x64 公开预发布候选
 
-**状态：公开预发布候选 v1.1.53-rc.1；产品版本 1.1.53。安装包附件待维护者上传。当前稳定版本、官网入口仍为 1.1.46。**
+**状态：公开预发布候选 v1.1.53-rc.1；产品版本 1.1.53。安装包和校验文件已上传。当前稳定版本、官网入口仍为 1.1.46。**
 
 ## 候选改动
 
@@ -16,9 +16,11 @@
 
 ## 发布范围
 
-本次为公开预发布候选，不是稳定发行。安装程序构建已通过，但尚未获得可信 Authenticode 签名，也未完成覆盖安装、干净机或真实原生资格验证。附件由维护者另行上传；请仅用于验收，安装前核对实际附件的完整性。Inno Setup 官方许可允许符合条款的商用与分发，官方建议商业用户购买商业许可（[许可条款](https://raw.githubusercontent.com/jrsoftware/issrc/is-6_7_3/license.txt) · [商业许可说明](https://jrsoftware.org/inno-setup/purchase)）。
+本次为公开预发布候选，不是稳定发行。安装程序构建已通过，但尚未获得可信 Authenticode 签名，也未完成覆盖安装、干净机或真实原生资格验证。安装包与校验文件均已上传；请仅用于验收，安装前核对实际附件的完整性。Inno Setup 官方许可允许符合条款的商用与分发，官方建议商业用户购买商业许可（[许可条款](https://raw.githubusercontent.com/jrsoftware/issrc/is-6_7_3/license.txt) · [商业许可说明](https://jrsoftware.org/inno-setup/purchase)）。
 
-预期安装包：`RealPLC_Agent_V1.1.53_x64.exe`，240,300,265 字节。[SHA-256 校验文件](../checksums/v1.1.53-rc.1/RealPLC_Agent_V1.1.53_x64.exe.sha256) 已登记；附件上传后仍应核对。
+已上传安装包：`RealPLC_Agent_V1.1.53_x64.exe`，240,300,265 字节。[SHA-256 校验文件](../checksums/v1.1.53-rc.1/RealPLC_Agent_V1.1.53_x64.exe.sha256) 已登记；下载后仍应核对。
+
+GitHub 自动生成的 Source code (zip/tar.gz) 仅包含此公开文档仓库的文档、校验文件、图片及 ST 演示，不包含 RealPLC Agent 产品实现源代码；安装请使用 Release 中的 EXE 附件。
 
 当前稳定下载仍为 [1.1.46](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.46)。
 
