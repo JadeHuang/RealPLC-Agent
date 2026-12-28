@@ -2,6 +2,16 @@
 
 本项目遵循 [Semantic Versioning](https://semver.org/) 进行版本管理。预发布版本使用 `-alpha`、`-beta.N` 或 `-rc.N` 后缀；已发布的版本文件和标签不覆盖、不复用。
 
+## [1.1.56] - 2026-12-28（官网已登记，GitHub 附件待同步）
+
+- 六个 .NET Framework 4.8 入口统一明确目标框架声明和相邻运行时配置（Agent UI、AgentHost、CloudBridge、Focus Worker、本地 HTTP、MCP），使用 Windows 系统默认的安全 TLS 和强加密，未修改全局 TLS/注册表、证书信任或云端地址。
+- 修复 1.1.54/1.1.55 配置缺失引发的 WebSocket 建连及检查更新 HTTPS SSL/TLS 问题。受影响机器上的两项独立临时配置 A/B 已确认恢复，但不等于新安装包干净机验收通过。
+- 保留 1.1.55 的连接阶段诊断、异常类型和错误码，以及 CloudBridge 中文日志编码修复；保持原有配对、身份、升级来源和下载校验保护。
+- HMI .NET 10 组件仅同步版本标签；八个版本化组件离线编译、六个 NET48 PE 目标框架及相邻配置、520 个载荷文件校验与 Windows x64 安装包构建通过。安装包未签名。
+- 官网当前版本元数据已核对：1.1.56、240,323,147 字节、SHA-256 `1f21b2d5e9d0a2814f032dddfc3cbf529cf59e68af2c48466baa2b73b1a09975`。GitHub Latest 仍为 1.1.46；请勿将待同步附件或尚未完成的安装、原生验证认作稳定发行。
+
+[官网版本入口](https://www.realplc.com/api/realplc-agent/releases/latest) · [版本说明](docs/RELEASE_NOTES_v1.1.56.md) · [MT1](docs/MT1_v1.1.56.md) · [SHA-256](checksums/v1.1.56/RealPLC_Agent_V1.1.56_x64.exe.sha256)
+
 ## [1.1.53-rc.1] - 2026-12-26（公开预发布候选）
 
 - CODESYS：新增独立单 POU 的私有临时工程、签名关闭、进程退出及文件身份核验与清理证据保护；未知状态保留记录，不自动重试或递归删除。新能力默认关闭。
