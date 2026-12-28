@@ -1,6 +1,6 @@
 # RealPLC Agent 1.1.56 · 统一 Windows 网络运行时兼容性修复
 
-**状态：官网版本接口已登记 1.1.56；GitHub Release 附件尚未同步。安装包未签名，尚未完成干净机及真实产品验收。当前 GitHub Latest 为 1.1.46。**
+**状态：官网版本接口已登记 1.1.56；GitHub 公开预发布 [v1.1.56-rc.1](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.56-rc.1) 附件已上传并核对。安装包未签名，尚未完成干净机及真实产品验收。当前 GitHub Latest 为 1.1.46。**
 
 ## 改动
 
@@ -17,8 +17,8 @@ Windows x64 包完成构建：八个版本化组件实际离线编译、逐字�
 
 - 官网版本信息：[查询入口](https://www.realplc.com/api/realplc-agent/releases/latest)；当前接口返回 1.1.56，下载地址为 [RealPLC-Agent-Setup-x64.exe](https://www.realplc.com/api/tia-agent/download)。
 - 构建文件名：`RealPLC_Agent_V1.1.56_x64.exe`；大小：240,323,147 字节；SHA-256：`1f21b2d5e9d0a2814f032dddfc3cbf529cf59e68af2c48466baa2b73b1a09975`。
-- [SHA-256 校验文件](../checksums/v1.1.56/RealPLC_Agent_V1.1.56_x64.exe.sha256)。本次核对官网元数据与本地构建记录，未重新下载整个安装包。
-- GitHub 当前发行：[Latest](https://github.com/JadeHuang/RealPLC-Agent/releases/latest)（1.1.46）。1.1.56 安装包和 SHA-256 附件尚未同步，待上传后核对 GitHub 资产大小与摘要；不预留未验证的附件直链。
+- [SHA-256 校验文件](../checksums/v1.1.56/RealPLC_Agent_V1.1.56_x64.exe.sha256)。本次核对官网元数据、GitHub 安装包资产大小及摘要、本地构建记录，并实际下载 GitHub 校验附件核对文本与 SHA-256，EXE 下载直链 HTTP 200、长度一致，未重新下载整个安装包。
+- GitHub 公开预发布：[v1.1.56-rc.1](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.56-rc.1) · [EXE](https://github.com/JadeHuang/RealPLC-Agent/releases/download/v1.1.56-rc.1/RealPLC_Agent_V1.1.56_x64.exe) · [SHA-256 附件](https://github.com/JadeHuang/RealPLC-Agent/releases/download/v1.1.56-rc.1/RealPLC_Agent_V1.1.56_x64.exe.sha256)。GitHub 当前 Latest 为 [1.1.46](https://github.com/JadeHuang/RealPLC-Agent/releases/latest)，保持不变。
 
 本安装程序未作 Authenticode 签名；请只从可信官方来源下载并在测试环境使用。SHA-256 核对完整性，不替代可信数字签名。GitHub 自动生成的 Source code 压缩包仅用于公开文档、校验文件、图片及演示，本仓库不含 RealPLC Agent 产品实现源码。
 

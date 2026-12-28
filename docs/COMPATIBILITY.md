@@ -6,7 +6,7 @@
 
 面向现有 Windows x64 环境。六个 .NET Framework 4.8 入口加入正确目标框架声明和相邻运行时配置，采用 Windows 系统默认安全 TLS；没有禁用证书验证、调整全局 TLS 设置或改变产品工程权限。HMI .NET 10 组件仅更新版本标签。
 
-本地构建与精确文件校验已通过，受影响机器上的临时配置 A/B 已确认恢复，但本安装程序的干净机、覆盖安装、正式 WSS 认证心跳、UI HTTPS 检查/下载及真实 CODESYS/TIA 资格验证仍待独立验收。未宣称扩大已验证的 IDE 或 Windows 支持范围。详见 [版本说明](RELEASE_NOTES_v1.1.56.md) 和 [MT1](MT1_v1.1.56.md)。
+本地构建与精确文件校验已通过，受影响机器上的临时配置 A/B 已确认恢复，但本安装程序的干净机、覆盖安装、正式 WSS 认证心跳、UI HTTPS 检查/下载及真实 CODESYS/TIA 资格验证仍待独立验收。未宣称扩大已验证的 IDE 或 Windows 支持范围。详见 [版本说明](RELEASE_NOTES_v1.1.56.md)、[MT1](MT1_v1.1.56.md) 和 [GitHub 公开预发布](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.56-rc.1)。官网与 GitHub 预发布已同步版本和校验值，不代表本机运行验收完成。GitHub Latest 保持 1.1.46。
 
 ## 1.1.53 公开预发布候选
 
