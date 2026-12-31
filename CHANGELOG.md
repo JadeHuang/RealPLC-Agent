@@ -2,6 +2,15 @@
 
 本项目遵循 [Semantic Versioning](https://semver.org/) 进行版本管理。预发布版本使用 `-alpha`、`-beta.N` 或 `-rc.N` 后缀；已发布的版本文件和标签不覆盖、不复用。
 
+## [1.1.67-rc.1] - 2026-12-31（Windows x64 公开预发布候选）
+
+- 基于原 1.1.67 的本地构建，保留 TIA 桌面读取候选、精确窗口与工程身份校验，以及 CODESYS 持久工作区、标准 MAIN 模板和相关本地验证组件。新增候选能力不代表实际原生操作已验收或可自动授权。
+- 继承 1.1.56 的网络运行时和升级身份保护；本次安装载荷与原 1.1.67 一致，不引入后续实验性启动权限变更。保持安装升级身份、依赖和工程权限边界，不自动访问或下装真实 PLC。
+- 原 1.1.67 双轮编译一致；本次 527 个安装载荷与 2 个嵌入资源共 529 项独立提取校验通过。安装包 `RealPLC_Agent_V1.1.67_x64.exe`（241,332,356 字节），SHA-256 `51fa514eaf3e342de82968864ac35bc557aad6cb8da72129d54d73c0256b2f67`，未作 Authenticode 签名。
+- 本候选未完成独立干净机、虚拟机连接、完整原生工程闭环及升级回退验收；GitHub Latest 1.1.46 保持不变；官网默认下载以实际版本接口为准。公开资产上传后的下载及 digest 回读另行验证，不将构建证据冒充正式发布证据。
+
+[GitHub 预发布](https://github.com/JadeHuang/RealPLC-Agent/releases/tag/v1.1.67-rc.1) · [EXE](https://github.com/JadeHuang/RealPLC-Agent/releases/download/v1.1.67-rc.1/RealPLC_Agent_V1.1.67_x64.exe) · [SHA-256 附件](https://github.com/JadeHuang/RealPLC-Agent/releases/download/v1.1.67-rc.1/RealPLC_Agent_V1.1.67_x64.exe.sha256) · [版本说明](docs/RELEASE_NOTES_v1.1.67.md) · [MT1](docs/MT1_v1.1.67.md) · [SHA-256](checksums/v1.1.67/RealPLC_Agent_V1.1.67_x64.exe.sha256)
+
 ## [1.1.56 / 1.1.56-rc.1] - 2026-12-28（官网已登记，GitHub 公开预发布）
 
 - 六个 .NET Framework 4.8 入口统一明确目标框架声明和相邻运行时配置（Agent UI、AgentHost、CloudBridge、Focus Worker、本地 HTTP、MCP），使用 Windows 系统默认的安全 TLS 和强加密，未修改全局 TLS/注册表、证书信任或云端地址。
